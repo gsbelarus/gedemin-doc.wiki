@@ -1,4 +1,3 @@
-# GDMN Salary
 >  Public Guide
 
 
