@@ -52,5 +52,6 @@ GDMN-Salary.Explorer
 
 > Проверить доступность сервера можно по адресу: IP:PORT/?token=gdmnPing
 
-<br>
-<center> [Посмотреть презентацию](http://slides.com/punkusha/deck-gdmn-salary) </center>
+<br/>
+
+<p align="center"><a href="http://slides.com/punkusha/deck-gdmn-salary">Посмотреть презентацию</a></p>
