@@ -51,3 +51,6 @@ GDMN-Salary.Explorer
 - перезапустить Гедымин.
 
 > Проверить доступность сервера можно по адресу: IP:PORT/?token=gdmnPing
+
+<br>
+<center> [Посмотреть презентацию](http://slides.com/punkusha/deck-gdmn-salary) </center>
