@@ -1,0 +1,1 @@
+GDMN Trade Agent
