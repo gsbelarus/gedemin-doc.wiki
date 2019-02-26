@@ -24,10 +24,14 @@ Cервис > Cинхронизация ПИ:
 1. нажать на иконку "папка" и выбрать директорию, в которой находится репозиторий gedemin-apps
 2. нажать на иконку "папка с лупой" и в контекстном меню отметить следующие файлы  для загрузки в БД **(без зависимостей)**:
 ```
-GDMN-Salary.Metadata
+GDMN-Salary.Metadata.Update Log
 GDMN-Salary.Macros
+GDMN-Salary.Красивые формы для Мобильного
+GDMN-Salary.Metadata
+GDMN-Salary.Macros.Подготовка данных - автозадача
 GDMN-Salary.Storage
 GDMN-Salary.Explorer
+GDMN-Salary.Metadata.Dates for TblCal
 ```
 3. нажать на иконку "молния" (синхронизация ПИ) - загрузить объекты в БД.
 
